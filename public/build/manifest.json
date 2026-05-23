@@ -1,0 +1,41 @@
+{
+  "resources/css/accessibility.css": {
+    "file": "assets/accessibility-CoNSspOe.css",
+    "src": "resources/css/accessibility.css",
+    "isEntry": true,
+    "name": "accessibility",
+    "names": [
+      "accessibility.css"
+    ]
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-D17oXXIY.css",
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "name": "app",
+    "names": [
+      "app.css"
+    ]
+  },
+  "resources/css/mobile.css": {
+    "file": "assets/mobile-6cCs0GRC.css",
+    "src": "resources/css/mobile.css",
+    "isEntry": true,
+    "name": "mobile",
+    "names": [
+      "mobile.css"
+    ]
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-tNMCZkGK.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  },
+  "resources/js/ux-enhancements.js": {
+    "file": "assets/ux-enhancements-BdceeiKB.js",
+    "name": "ux-enhancements",
+    "src": "resources/js/ux-enhancements.js",
+    "isEntry": true
+  }
+}
